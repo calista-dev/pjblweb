@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calista's Portofolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <img src="clsta.jpeg"
+            alt="Foto Profil"
+            class="profile">
+
+            <div class="hero-text">
+
+                <h1>Calista's Portofolio</h1>
+
+                <p>
+                    Pelajar PPLG <span>|</span>
+                    Web Developer <span>|</span>
+                    UI Designer
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</header>
+
+<nav>
+    <a href="#about">Tentang</a>
+    <a href="#projects">Project</a>
+    <a href="#form">Form</a>
+    <a href="#contact">Kontak</a>
+</nav>
+
+<section id="about">
+
+    <h2>Tentang Saya</h2>
+
+    <p>
+        Halo! Saya Calista Azra Ramazani. Saya adalah seorang pelajar
+        SMK Negeri 1 Purbalingga yang mengambil jurusan Pengembangan
+        Perangkat Lunak dan Gim. Saya memiliki minat pada dunia IT
+        dan desain website, senang mencoba hal-hal baru, belajar coding,
+        dan mengembangkan kemampuan saya melalui berbagai project sederhana.
+    </p>
+
+</section>
+
+<section id="projects">
+
+    <h2>Project</h2>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="wisata.png"
+            alt="Website Wisata"
+            class="project-img">
+
+            <h3>Website Wisata</h3>
+
+            <p>
+                Website informasi tempat wisata dengan tampilan menarik.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="kasir.png"
+            alt="Aplikasi Kasir"
+            class="project-img">
+
+            <h3>Aplikasi Kasir</h3>
+
+            <p>
+                Aplikasi kasir sederhana menggunakan bahasa C#.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="form">
+
+    <h2>Form Data Diri</h2>
+
+    <form class="form-box">
+
+        <label>Nama Lengkap:</label>
+        <input type="text">
+
+        <label>Alamat:</label>
+        <textarea rows="4"></textarea>
+
+        <label>Tempat Lahir:</label>
+        <input type="text">
+
+        <label>Tanggal Lahir:</label>
+        <input type="date">
+
+        <label>Nomor HP:</label>
+        <input type="tel">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Password:</label>
+        <input type="password">
+
+        <label>Jenis Kelamin:</label>
+
+        <div class="radio-group">
+
+            <div class="option">
+                <input type="radio" name="jk" id="laki">
+                <label for="laki">Laki-laki</label>
+            </div>
+
+            <div class="option">
+                <input type="radio" name="jk" id="perempuan">
+                <label for="perempuan">Perempuan</label>
+            </div>
+
+        </div>
+
+        <label>Agama:</label>
+
+        <select>
+            <option>Islam</option>
+            <option>Kristen</option>
+            <option>Katolik</option>
+            <option>Hindu</option>
+            <option>Buddha</option>
+        </select>
+
+        <label>Hobi:</label>
+
+        <div class="checkbox-group">
+
+            <div class="option">
+                <input type="checkbox" id="membaca">
+                <label for="membaca">Membaca</label>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="olahraga">
+                <label for="olahraga">Olahraga</label>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="gaming">
+                <label for="gaming">Gaming</label>
+            </div>
+
+        </div>
+
+        <button type="submit">Kirim</button>
+
+        <div id="hasilKomentar"></div>
+
+    </form>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Kontak</h2>
+
+    <div class="contact-item">
+
+        <i class="fas fa-envelope"></i>
+
+        <a href="mailto:cazraramazani@email.com">
+            cazraramazani@email.com
+        </a>
+
+    </div>
+
+    <div class="contact-item">
+
+        <i class="fab fa-instagram"></i>
+
+        <a href="https://instagram.com/clszraa" target="_blank">
+            @clszraa
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Calista's Portfolio</p>
+</footer>
+
+<script src="notif.js"></script>
+
+</body>
+</html>
